@@ -1,0 +1,45 @@
+{
+    "Ubuntu": [
+        "sudo apt install apache",
+        "sudo apt install apache22222"
+    ],
+    "Mint": [
+        "ls Escritorio/",
+        "ls",
+        "mkdir jaja"
+    ],
+    "Ubuntu2": [
+        "sudo apt install apache4"
+    ],
+    "Minty": [
+        "ls"
+    ],
+    "LAMPmint": [
+        "ls -a",
+        "ls -la",
+        "ipconfig",
+        "ifconfig",
+        "ipcs",
+        "arp -a",
+        "uptime",
+        "df -h",
+        "free -h",
+        "w",
+        "hostname",
+        "-I",
+        "systemctl status",
+        "iostat"
+    ],
+    "KALI": [
+        "ifconfig",
+        "ls -a",
+        "vmstat 1 5",
+        "cat /proc/meminfo",
+        "ss -tuln",
+        "free -h",
+        "ipcs"
+    ],
+    "mi": [
+        "ipconfig"
+    ]
+}

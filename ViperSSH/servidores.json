@@ -1,0 +1,32 @@
+[
+    {
+        "nombre": "Ubuntu",
+        "ipAdd": "164.80.45.6",
+        "usuario": "admin",
+        "contrasenia": "8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918"
+    },
+    {
+        "nombre": "Mint",
+        "ipAdd": "192.168.18.250",
+        "usuario": "tefadmin",
+        "contrasenia": "gAAAAABoLkkVVPe_pUxvYaKSvIoRk1uPhql-VeaFzIMAuVDClo9uvya4zISwcXNa1e0VhOlQsPWLzALFpF-1uDrkPdzrRuOs2A=="
+    },
+    {
+        "nombre": "LAMPmint",
+        "ipAdd": "192.168.101.30",
+        "usuario": "fabian",
+        "contrasenia": "gAAAAABogtctm0go19bFdJlPoj2pLhd24QvWys1Hg5i8b6eqOgUA45HBHrEKO289T9qwQPEcXzthoE6jse5_OvZfWMys1hy0kQ=="
+    },
+    {
+        "nombre": "KALI",
+        "ipAdd": "192.168.100.95",
+        "usuario": "kali",
+        "contrasenia": "gAAAAABoj-qVTgUy65oUZ_brXCc7lxP853zASHay5EC3ggQvU-gZuzdCLS7GQtHRZHu_6z_871NHSvcw3NHvOKut_Xk1dr496A=="
+    },
+    {
+        "nombre": "mi",
+        "ipAdd": "192.168.101.13",
+        "usuario": "Fabian",
+        "contrasenia": "gAAAAABo-F-R0WvGaByN81CjyjOviK4V8VUJsEkDqZIVI6-JYovBm07X7utB9qVCCv3befsoRYVQd-hCbvc28_nFGf1rjAyo_w=="
+    }
+]
